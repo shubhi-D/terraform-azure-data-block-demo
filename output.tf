@@ -11,3 +11,7 @@ output "rg_loaction" {
 output "rg_id" {
   value = data.azurerm_resource_group.existing_rg.id
 }
+
+output "rg_tags" {
+  value = data.azurerm_resource_group.existing_rg.tags
+}
